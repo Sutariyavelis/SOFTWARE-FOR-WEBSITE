@@ -1,0 +1,11 @@
+.app {
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+
+    .preview-area {
+        flex: 1;
+        height: 100vh;
+        overflow: auto;
+    }
+}

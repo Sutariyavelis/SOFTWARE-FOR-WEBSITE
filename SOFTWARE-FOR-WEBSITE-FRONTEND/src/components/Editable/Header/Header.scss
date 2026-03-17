@@ -1,0 +1,25 @@
+.header {
+    color: #000;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+
+    &.design-0 {
+        background-color: #f8f9fa;
+        text-align: center;
+    }
+
+    &.design-1 {
+        background-color: #e9ecef;
+        text-align: left;
+        display: flex;
+        align-items: center;
+    }
+
+    &.design-2 {
+        background-color: #d1ecf1;
+        text-align: right;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+    }
+}
